@@ -1,0 +1,8 @@
+hardware,type,tdp_watts,idle_watts,baseline_requests_per_hour,source_note
+CPU Server,CPU,250,75,800,Scenario assumption for baseline server
+NVIDIA T4,GPU,70,20,3500,NVIDIA public T4 max power; throughput scenario
+NVIDIA A10,GPU,150,45,7500,Public/spec commonly listed A10 TDP; throughput scenario
+NVIDIA A100 PCIe 80GB,GPU,300,60,18000,NVIDIA A100 80GB PCIe product brief; throughput scenario
+NVIDIA H100 PCIe,GPU,350,75,36000,NVIDIA H100 PCIe product brief; throughput scenario
+NVIDIA H100 SXM,GPU,700,90,65000,NVIDIA H100 product page; throughput scenario
+Jetson AGX Xavier,Edge GPU,30,8,700,NVIDIA Jetson power modes; throughput scenario

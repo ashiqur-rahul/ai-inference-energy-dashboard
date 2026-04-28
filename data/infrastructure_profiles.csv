@@ -1,0 +1,5 @@
+facility_profile,pue,source_note
+Efficient Hyperscale,1.2,Scenario assumption for efficient modern facility
+Modern Data Center,1.35,Scenario assumption
+Industry Average,1.56,Uptime Institute Global Data Center Survey 2024 average PUE
+Legacy Facility,1.8,Scenario assumption

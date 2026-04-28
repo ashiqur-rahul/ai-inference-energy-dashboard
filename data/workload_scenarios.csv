@@ -1,0 +1,7 @@
+workload,category,avg_tokens_or_units,latency_seconds_baseline,relative_compute_intensity,pipeline_overhead_factor
+Embedding Model,embedding,40,0.06,0.08,1.0
+Small LLM Chat,llm,250,0.2,0.35,1.0
+Medium LLM Chat,llm,850,0.55,0.9,1.0
+Large LLM Chat,llm,1800,1.1,1.8,1.0
+Vision Classification,vision,120,0.12,0.18,1.0
+RAG Query Pipeline,rag,650,0.35,0.65,1.15

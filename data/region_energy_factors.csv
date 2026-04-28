@@ -1,0 +1,5 @@
+region,carbon_intensity_gco2_per_kwh,electricity_price_usd_per_kwh,source_note
+Global Average,480,0.18,Ember global electricity generation carbon intensity 2023 and scenario electricity price
+Germany,371,0.32,Ember European Electricity Review 2024 / scenario commercial electricity price
+United States,373,0.14,EPA/EIA style US grid factor converted from ~823 lb/MWh and scenario commercial price
+EU Average,213,0.27,Carbon Brief/Ember EU reported intensity and scenario price
